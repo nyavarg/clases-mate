@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clases particulares de matemáticas UC</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+body{margin:0}
+a{color:#1d4ed8}a:hover{color:#1e3a8a}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;margin:0;line-height:1.15}
+h2{font-size:30px}h3{font-size:19px}p{margin:0}
+section{max-width:760px;margin:0 auto;padding:48px 20px 0;display:flex;flex-direction:column;gap:20px}
+.card{background:#fff;border:1px solid #dbe1ee;border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.box{overflow-x:auto;background:#fff;border:1px solid #dbe1ee;border-radius:14px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:12px 10px;border-bottom:1px solid #e6eaf3;text-align:center;font-size:15px}
+thead th{background:#14213d;color:#fff;font-weight:600}
+tbody th{text-align:left;font-weight:600}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:#f5f7fb;overflow-wrap:break-word}
+h2{font-size:clamp(24px,6vw,30px)}
+section{padding-top:clamp(32px,7vw,48px)}
+.grid{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}
+@media (max-width:600px){
+ header a{align-self:stretch;text-align:center}
+ .box{background:none;border:0;overflow:visible}
+ table,tbody,tr,th,td{display:block;width:100%}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ tr{background:#fff;border:1px solid #dbe1ee;border-radius:14px;overflow:hidden;margin-bottom:12px}
+ tbody th{background:#14213d;color:#fff;padding:10px 16px}
+ td{display:flex;justify-content:space-between;gap:16px;text-align:right;padding:10px 16px}
+ td::before{content:attr(data-label);text-align:left;color:#4a5673}
+ tr td:last-child{border-bottom:0}
+}
+</style>
+</head>
+<body>
+<div style="background:#f5f7fb;color:#14213d;font-family:Inter,sans-serif;font-size:16px;line-height:1.55;padding-bottom:56px">
+
+<header style="background:#14213d;color:#fff;padding:clamp(32px,8vw,56px) 20px">
+<div style="max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:18px;align-items:flex-start">
+<h1 style="font-size:clamp(30px,7vw,44px)">Clases particulares de matemáticas UC</h1>
+<p style="font-size:clamp(16px,4vw,19px);color:#d6def2;max-width:720px">Si un ramo de matemáticas se te está haciendo cuesta arriba, podemos trabajarlo juntos, a tu ritmo y con material que preparo especialmente para el curso. Las clases duran 1 hora y 10 minutos y pueden ser online, presenciales en el Campus San Joaquín o a domicilio.</p>
+<a href="#contacto" style="background:#ffd166;color:#14213d;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:10px">Agenda tu diagnóstico gratuito</a>
+</div>
+</header>
+
+<section>
+<h2>En qué ramos te puedo ayudar</h2>
+<p>Este semestre hago clases de Precálculo (MAT1000), Cálculo 1 (MAT1100 y MAT1610), Introducción al Cálculo (MAT1107) e Introducción al Álgebra y Geometría (MAT1207). El material teórico y práctico es de elaboración propia y lo renuevo cada semestre para que siga los contenidos actuales de cada curso.</p>
+</section>
+
+<section>
+<h2>Cómo trabajamos</h2>
+<p>Antes de la primera clase podemos reunirnos 15 minutos por videollamada, sin costo. Es una buena instancia para que me cuentes qué quieres lograr y para que yo te explique mi forma de trabajar.</p>
+<p>En cada clase ajustamos la proporción entre teoría y práctica según lo que tú o tu grupo necesiten. Al terminar, te envío un sumario teórico y una guía de ejercicios, de modo que puedas seguir practicando por tu cuenta mientras la materia todavía está fresca.</p>
+</section>
+
+<section>
+<h2>Precios</h2>
+<p>Puedes venir por tu cuenta o armar un grupo de hasta 4 personas, y tomar una clase aislada o un programa mensual. Mientras más sean en el grupo y más clases agenden en el mes, menor es el <strong>valor por clase y por persona</strong>. En las clases a domicilio, el precio base puede variar según la ubicación.</p>
+<div class="box">
+<table>
+<thead><tr><th scope="col">Grupo</th><th scope="col">1 clase</th><th scope="col">2 al mes</th><th scope="col">3 al mes</th><th scope="col">4 al mes</th></tr></thead>
+<tbody>
+<tr><th scope="row">1 persona</th><td data-label="1 clase">$16.000</td><td data-label="2 al mes">$13.600</td><td data-label="3 al mes">$12.800</td><td data-label="4 al mes">$11.200</td></tr>
+<tr><th scope="row">2 personas</th><td data-label="1 clase">$13.600</td><td data-label="2 al mes">$11.560</td><td data-label="3 al mes">$10.880</td><td data-label="4 al mes">$9.520</td></tr>
+<tr><th scope="row">3 personas</th><td data-label="1 clase">$12.800</td><td data-label="2 al mes">$10.880</td><td data-label="3 al mes">$10.240</td><td data-label="4 al mes">$8.960</td></tr>
+<tr><th scope="row">4 personas</th><td data-label="1 clase">$11.200</td><td data-label="2 al mes">$9.520</td><td data-label="3 al mes">$8.960</td><td data-label="4 al mes">$7.840</td></tr>
+</tbody>
+</table>
+</div>
+<h3>Beneficios de cada programa</h3>
+<p>Todas las opciones incluyen material de estudio. Los programas más largos, además, amplían el plazo para resolver dudas después de clase y suman sesiones de ejercicios gratuitas.</p>
+<div class="box">
+<table>
+<thead><tr><th scope="col">Programa</th><th scope="col">Material de estudio</th><th scope="col">Dudas post-clase</th><th scope="col">Sesiones de ejercicios gratis (40 min)</th></tr></thead>
+<tbody>
+<tr><th scope="row">1 clase aislada</th><td data-label="Material de estudio">Sí</td><td data-label="Dudas post-clase">3 días hábiles</td><td data-label="Sesiones de ejercicios gratis (40 min)">0</td></tr>
+<tr><th scope="row">2 clases en el mes</th><td data-label="Material de estudio">Sí</td><td data-label="Dudas post-clase">4 días hábiles</td><td data-label="Sesiones de ejercicios gratis (40 min)">0</td></tr>
+<tr><th scope="row">3 clases en el mes</th><td data-label="Material de estudio">Sí</td><td data-label="Dudas post-clase">5 días hábiles</td><td data-label="Sesiones de ejercicios gratis (40 min)">1</td></tr>
+<tr><th scope="row">4 clases en el mes</th><td data-label="Material de estudio">Sí</td><td data-label="Dudas post-clase">Todo el mes</td><td data-label="Sesiones de ejercicios gratis (40 min)">2</td></tr>
+</tbody>
+</table>
+</div>
+<div class="card" style="background:#fff6da;border-color:#f0d680"><h3>¿Prefieres probar primero?</h3><p>Puedes partir con una sola clase, que se cobra a la tarifa regular según el número de integrantes. Si dentro de las 48 horas siguientes deciden inscribirse en un programa mensual, ese monto se abona íntegramente al total del programa.</p></div>
+</section>
+
+<section>
+<h2>Programas mensuales</h2>
+<p>Un programa reúne un paquete de clases que se realizan en el plazo estricto de un mes desde la primera sesión, sin posibilidad de agendar fuera de ese periodo. La única excepción es que reagendes una clase, en cuyo caso el plazo se extiende 2 semanas.</p>
+<p>El pago se hace por adelantado, antes de la primera clase o, si contratas el programa después de una sesión inicial, antes de la segunda. En ese momento dejamos agendadas todas las clases y sesiones de ejercitación. Al comenzar un nuevo ciclo te preguntaré si quieres mantener, modificar o finalizar el programa.</p>
+<h3>Si alguien deja el grupo</h3>
+<p>El descuento grupal depende de que todos los integrantes permanezcan durante el mes contratado. Si una persona se retira con el ciclo ya iniciado, le devuelvo el saldo de su pago inicial después de descontar las clases ya realizadas, a la tarifa que corresponde a ese número de clases, y la diferencia de descuento que su salida genera para el resto del grupo en ese ciclo. Así, quienes continúan conservan su tarifa hasta fin de mes. Si el cálculo da cero o un número negativo, no hay reembolso ni cobro adicional.</p>
+<p style="background:#fff;border:1px solid #dbe1ee;border-radius:14px;padding:18px">Por ejemplo, supongamos que 3 personas pagan 4 clases y una se retira después de la segunda. Esa persona pagó $35.840 y las 2 clases que tomó en un grupo de 3 cuestan $21.760. Las otras dos, como grupo de 2, habrían pagado $38.080 cada una por las 4 clases, por lo que queda una diferencia de 2 × ($38.080 − $35.840) = $4.480. La devolución es entonces $35.840 − $21.760 − $4.480 = <strong>$9.600</strong>.</p>
+</section>
+
+<section>
+<h2>Cancelaciones</h2>
+<p>Sé que a veces surgen imprevistos. Si me avisas con 24 horas o más de anticipación, o si se trata de un caso de fuerza mayor, puedes reagendar la clase, pedir que te envíe la clase grabada en la fecha original o cancelarla y recibir la devolución del 80% de su valor.</p>
+<p>Si el aviso llega con menos de 24 horas y no hay una justificación válida, tienes dos caminos. Puedes cancelar definitivamente y recibir la devolución del 70% del valor de la clase, o pagar un recargo del 30% de ese valor para reagendarla o recibirla grabada. Cuando soy yo quien cancela, la clase se puede reagendar sin ninguna penalización.</p>
+<div class="card">
+<h3>Qué se considera fuerza mayor</h3>
+<p>Son circunstancias imprevistas, ajenas al control de las partes, que impiden de forma objetiva o prudente realizar la sesión. Entran aquí las emergencias médicas propias o de familiares directos (una enfermedad súbita, un accidente, una hospitalización o un duelo), las fallas técnicas graves y los cortes prolongados de luz, agua o internet en el lugar de la clase, los eventos climáticos extremos y las alertas de seguridad pública.</p>
+<p>También se incluyen las interrupciones del transporte que impidan llegar a tiempo, como accidentes viales, bloqueos o fallas del servicio; los contratiempos laborales o académicos urgentes e inaplazables, como una citación, una avería doméstica crítica o un cambio repentino de turno; y, para menores o dependientes, los imprevistos en su cuidado.</p>
+</div>
+</section>
+
+<section>
+<h2>Atrasos</h2>
+<p>Si vienes con retraso, te espero hasta 20 minutos desde la hora acordada, aunque la clase termina a la hora agendada originalmente. Pasado ese margen, se considera realizada y te envío el material de estudio. Si quien se atrasa soy yo, tienes garantizada la clase completa; cuando no sea posible hacerla en esa misma sesión, habrá opciones para terminarla en otro momento sin recargo.</p>
+</section>
+
+<section>
+<h2>Formas de pago</h2>
+<p>Puedes pagar en efectivo, por transferencia bancaria o con tarjeta de débito o crédito.</p>
+</section>
+
+<section id="contacto">
+<div class="card" style="background:#14213d;color:#fff;border-color:#14213d;padding:clamp(20px,6vw,32px)">
+<h2>Contacto</h2>
+<p>Si quieres agendar tu diagnóstico gratuito o tienes alguna duda, escríbeme.</p>
+<p>Nombre: [TU NOMBRE]</p>
+<p>WhatsApp: [TU NÚMERO]</p>
+<p>Correo: [TU CORREO]</p>
+<p>Instagram: [TU USUARIO]</p>
+</div>
+</section>
+</div>
+</body>
+</html>
